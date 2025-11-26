@@ -1,0 +1,17 @@
+.containerUl{
+    list-style-type: none;
+}
+
+li{
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+}
+
+li button{
+    border: none;
+    background-color: transparent;
+    padding: 0;
+}
